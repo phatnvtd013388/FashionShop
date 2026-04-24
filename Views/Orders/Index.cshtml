@@ -1,0 +1,60 @@
+﻿@model IEnumerable<FashionShop.Models.Order>
+@{
+    ViewData["Title"] = "Quản lý đơn hàng";
+}
+
+<h2 class="text-danger fw-bold my-4 border-bottom pb-2">QUẢN LÝ ĐƠN HÀNG</h2>
+
+<div class="table-responsive">
+    <table class="table table-bordered table-striped align-middle shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Mã ĐH</th>
+                <th>Ngày đặt</th>
+                <th>Khách hàng</th>
+                <th>Tổng tiền</th>
+                <th style="width: 200px;">Trạng thái</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td class="fw-bold text-primary">#@item.Id</td>
+
+                    <td>@item.OrderDate?.ToString("dd/MM/yyyy HH:mm")</td>
+
+                    <td>
+                        <span class="fw-bold">@item.CustomerName</span> <br>
+                        <small class="text-muted">@item.PhoneNumber</small>
+                    </td>
+
+                    <td class="text-danger fw-bold">@item.TotalAmount?.ToString("#,##0") đ</td>
+
+                    <td>
+                        <form asp-action="UpdateStatus" method="post">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <select name="status" class="form-select form-select-sm fw-bold border-0
+                                    @(item.Status == "Pending" || item.Status == "Mới đặt" ? "text-primary" :
+                                                                                    item.Status == "Shipping" || item.Status == "Đang giao" ? "text-warning" :
+                                                                                    item.Status == "Completed" || item.Status == "Đã giao" ? "text-success" : "text-danger")"
+                                onchange="this.form.submit()">
+
+                                <option value="Pending" selected="@(item.Status == "Pending" || item.Status == "Mới đặt")">Mới đặt</option>
+                                <option value="Shipping" selected="@(item.Status == "Shipping" || item.Status == "Đang giao")">Đang giao</option>
+                                <option value="Completed" selected="@(item.Status == "Completed" || item.Status == "Đã giao")">Đã giao</option>
+                                <option value="Cancelled" selected="@(item.Status == "Cancelled" || item.Status == "Đã hủy")">Đã hủy</option>
+                            </select>
+                        </form>
+                    </td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm text-white">
+                            <i class="bi bi-eye-fill"></i> Xem chi tiết
+                        </a>
+                    </td>
+                </tr>
+                        }
+        </tbody>
+    </table>
+</div>

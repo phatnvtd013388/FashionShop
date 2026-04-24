@@ -1,0 +1,249 @@
+@model List<FashionShop.Models.CartItem>
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+}
+
+<style>
+    /* CSS CHO GIỎ HÀNG */
+    :root {
+        --primary-color: #1a237e;
+        --secondary-color: #536dfe;
+        --bg-light: #f8f9fa;
+    }
+
+    /* Nút số lượng */
+    .qty-btn {
+        width: 32px;
+        height: 32px;
+        background: #fff;
+        border: 1px solid #dee2e6;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: 0.2s;
+        text-decoration: none;
+        color: #333;
+    }
+
+        .qty-btn:hover {
+            background: var(--primary-color);
+            color: #fff;
+            border-color: var(--primary-color);
+        }
+
+    .qty-input {
+        width: 40px;
+        text-align: center;
+        border: none;
+        background: transparent;
+        font-weight: bold;
+    }
+
+    /* Nút xóa */
+    .btn-remove {
+        color: #999;
+        transition: 0.2s;
+        cursor: pointer;
+    }
+
+        .btn-remove:hover {
+            color: #dc3545;
+        }
+
+    /* Dropdown chọn size (Minh họa) */
+    .select-variant {
+        border: none;
+        background: #f1f5f9;
+        padding: 5px 10px;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+        .cart-header-desktop {
+            display: none !important;
+        }
+        .cart-item-row {
+            padding: 15px !important;
+            border-bottom: 1px solid #eee;
+        }
+        .cart-item-info {
+            width: 100% !important;
+            margin-bottom: 15px;
+        }
+        .cart-item-qty {
+            width: 50% !important;
+            text-align: left !important;
+        }
+        .cart-item-total {
+            width: 50% !important;
+            text-align: right !important;
+        }
+        .qty-btn {
+            width: 28px;
+            height: 28px;
+        }
+    }
+</style>
+
+<div class="container py-5">
+
+    @if (Model != null && Model.Count > 0)
+    {
+        <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-bag-check-fill text-primary fs-2 me-3"></i>
+            <h2 class="fw-bold text-uppercase m-0">Giỏ hàng (@Model.Count sản phẩm)</h2>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+                    <div class="card-header bg-white py-3">
+                        <div class="row fw-bold text-muted small text-uppercase cart-header-desktop">
+                            <div class="col-6">Sản phẩm</div>
+                            <div class="col-3 text-center">Số lượng</div>
+                            <div class="col-3 text-end">Thành tiền</div>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        @foreach (var item in Model)
+                        {
+                            <div class="row align-items-center border-bottom p-4 m-0 hover-bg-light cart-item-row">
+                                <div class="col-6 d-flex align-items-center cart-item-info">
+                                    <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Product.Id">
+                                        <img src="/images/@item.Product.Image" class="rounded-3 border shadow-sm"
+                                             style="width: 80px; height: 80px; object-fit: cover;"
+                                             onerror="this.src='https://dummyimage.com/80x80/dee2e6/6c757d.jpg';">
+                                    </a>
+                                    <div class="ms-3">
+                                        <h6 class="fw-bold mb-1">
+                                            <a asp-controller="Home" asp-action="Details" asp-route-id="@item.Product.Id" class="text-decoration-none text-dark">
+                                                @item.Product.Name
+                                            </a>
+                                        </h6>
+                                        <div class="text-muted small mb-2">Đơn giá: <span class="text-dark fw-bold">@item.Product.Price.ToString("#,##0") đ</span></div>
+
+                                        <div class="d-flex gap-2">
+                                            @if (!string.IsNullOrEmpty(item.Size) && item.Size != "Freesize")
+                                            {
+                                                <span class="badge bg-light text-dark border p-2">Size: @item.Size</span>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-3 cart-item-qty">
+                                    <div class="d-flex align-items-center justify-content-center bg-light rounded-pill p-1" style="width: fit-content; margin: 0 auto;">
+                                        <a href="/Cart/UpdateCart?id=@item.Product.Id&size=@item.Size&quantity=@(item.Quantity - 1)" class="qty-btn shadow-sm">
+                                            <i class="bi bi-dash"></i>
+                                        </a>
+
+                                        <input type="text" value="@item.Quantity" class="qty-input" readonly />
+
+                                        <a href="/Cart/UpdateCart?id=@item.Product.Id&size=@item.Size&quantity=@(item.Quantity + 1)" class="qty-btn shadow-sm">
+                                            <i class="bi bi-plus"></i>
+                                        </a>
+                                    </div>
+                                    <div class="text-center mt-2">
+                                        <a href="/Cart/Remove?id=@item.Product.Id&size=@item.Size" class="text-decoration-none small btn-remove">
+                                            <i class="bi bi-trash"></i> Xóa
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="col-3 text-end cart-item-total">
+                                    <span class="fw-bold text-primary fs-5">@((item.Product.Price * item.Quantity).ToString("#,##0")) đ</span>
+                                </div>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="card-footer bg-white p-3">
+                        <a asp-controller="Home" asp-action="Index" class="text-decoration-none fw-bold text-primary">
+                            <i class="bi bi-arrow-left"></i> Tiếp tục mua sắm
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                @if (TempData["Error"] != null)
+                {
+                    <div class="alert alert-danger alert-dismissible shadow-sm">
+                        @TempData["Error"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success alert-dismissible shadow-sm">
+                        @TempData["Success"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+                <div class="card shadow-sm border-0 rounded-4 mb-4">
+                    <div class="card-body p-4">
+                        <h6 class="fw-bold text-uppercase mb-3"><i class="bi bi-ticket-perforated-fill me-2 text-warning"></i>Mã giảm giá</h6>
+                        <form asp-action="ApplyVoucher" method="post">
+                            <div class="input-group">
+                                <input type="text" name="code" value="@ViewBag.VoucherCode" class="form-control" placeholder="Nhập mã Voucher">
+                                <button class="btn btn-dark" type="submit">Áp dụng</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 rounded-4 bg-primary text-white position-relative overflow-hidden">
+                    <i class="bi bi-credit-card position-absolute" style="font-size: 10rem; opacity: 0.1; right: -30px; bottom: -30px;"></i>
+
+                    <div class="card-body p-4 position-relative" style="z-index: 2;">
+                        <h5 class="fw-bold text-uppercase mb-4 border-bottom border-white pb-3 border-opacity-25">Thông tin thanh toán</h5>
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-white-50">Tạm tính:</span>
+                            <span class="fw-bold">@(((decimal)ViewBag.Total).ToString("#,##0")) đ</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-white-50">Giảm giá:</span>
+                            <span class="fw-bold text-warning">-@(((decimal)ViewBag.Discount).ToString("#,##0")) đ</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4">
+                            <span class="text-white-50">Phí vận chuyển:</span>
+                            <span class="fw-bold text-success">@((decimal)ViewBag.ShippingFee == 0 ? "Miễn phí" : ((decimal)ViewBag.ShippingFee).ToString("#,##0") + " đ")</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mb-4 pt-3 border-top border-white border-opacity-25">
+                            <span class="fs-5 text-uppercase">Tổng cộng:</span>
+                            <span class="fs-3 fw-bold text-warning">@(((decimal)ViewBag.FinalTotal).ToString("#,##0")) đ</span>
+                        </div>
+
+                        <a asp-controller="Cart" asp-action="Checkout" class="btn btn-light w-100 rounded-pill fw-bold py-3 text-primary shadow">
+                            TIẾN HÀNH ĐẶT HÀNG <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+
+                        <div class="text-center mt-3 small text-white-50">
+                            <i class="bi bi-shield-lock-fill me-1"></i> Bảo mật thanh toán 100%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5">
+            <div class="mb-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/11329/11329060.png" width="200" class="opacity-75" alt="Empty Cart">
+            </div>
+            <h3 class="fw-bold text-dark">Giỏ hàng của bạn đang trống</h3>
+            <p class="text-muted">Có vẻ như bạn chưa thêm sản phẩm nào vào giỏ hàng.</p>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-primary rounded-pill px-5 py-2 mt-3 shadow fw-bold">
+                MUA SẮM NGAY
+            </a>
+        </div>
+        
+    }
+</div>

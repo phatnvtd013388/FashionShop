@@ -1,0 +1,293 @@
+﻿@model List<FashionShop.Models.Product>
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+	ViewData["Title"] = "Săn Sale Giá Sốc";
+    var userRole = HttpContextAccessor.HttpContext?.Session?.GetString("Role");
+}
+
+<style>
+
+	/* CSS RIÊNG CHO TRANG KHUYẾN MÃI */
+		.sale-header {
+				background: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);
+				color: white;
+				padding: 60px 0;
+				position: relative;
+				overflow: hidden;
+
+	}
+
+
+	/* Hiệu ứng vé Voucher */
+		.coupon-card {
+				background: #fff;
+				border-radius: 8px;
+				position: relative;
+				overflow: hidden;
+				transition: transform 0.3s;
+				border: 1px solid #ffecec;
+				box-shadow: 0 4px 15px rgba(255, 0, 0, 0.1);
+
+	}
+
+				.coupon-card:hover {
+						transform: translateY(-5px);
+
+		}
+
+		.coupon-left {
+				background: #fff0f0;
+				border-right: 2px dashed #ffcccc;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				flex-direction: column;
+
+	}
+
+
+	/* Trang trí hình tròn khuyết ở vé */
+		.coupon-card::before, .coupon-card::after {
+				content: "";
+				position: absolute;
+				width: 20px;
+				height: 20px;
+				background: #f8f9fa; /* Trùng màu nền web */
+				border-radius: 50%;
+				left: 29%; /* Căn chỉnh với đường kẻ dọc */
+
+	}
+
+		.coupon-card::before {
+				top: -10px;
+
+	}
+
+		.coupon-card::after {
+				bottom: -10px;
+
+	}
+
+
+	/* Flash Sale Timer Box */
+		.timer-box {
+				background: #000;
+				color: #fff;
+				font-weight: bold;
+				padding: 10px 15px;
+				border-radius: 8px;
+				font-size: 1.5rem;
+				min-width: 60px;
+				display: inline-block;
+
+	}
+
+
+	/* Sản phẩm Sale */
+		.product-sale-card {
+				transition: all 0.3s;
+				border: 1px solid #eee;
+
+	}
+
+				.product-sale-card:hover {
+						border-color: #ff0844;
+						box-shadow: 0 5px 20px rgba(255, 8, 68, 0.15);
+
+		}
+</style>
+
+<div class="sale-header text-center mb-5">
+	<i class="bi bi-lightning-charge-fill position-absolute text-white opacity-25" style="font-size: 15rem; top: -50px; left: -50px;"></i>
+	<i class="bi bi-tags-fill position-absolute text-white opacity-25" style="font-size: 10rem; bottom: -20px; right: -20px;"></i>
+
+	<div class="container position-relative z-1">
+		<span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill mb-3 animate__animated animate__pulse animate__infinite">
+			⚡ FLASH SALE ĐANG DIỄN RA
+		</span>
+		<h1 class="display-3 fw-bold text-uppercase mb-2">Siêu Sale Giữa Tháng</h1>
+		<p class="fs-4 mb-4 text-white-50">Săn deal hời - Giảm tới 70% - Freeship toàn quốc</p>
+
+		<div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+			<div class="text-center">
+				<div class="timer-box" id="hours">08</div>
+				<div class="small mt-1 text-uppercase">Giờ</div>
+			</div>
+			<div class="fs-2 fw-bold text-white">:</div>
+			<div class="text-center">
+				<div class="timer-box" id="minutes">45</div>
+				<div class="small mt-1 text-uppercase">Phút</div>
+			</div>
+			<div class="fs-2 fw-bold text-white">:</div>
+			<div class="text-center">
+				<div class="timer-box bg-white text-danger" id="seconds">12</div>
+				<div class="small mt-1 text-uppercase">Giây</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="container">
+
+	<div class="d-flex align-items-center mb-4">
+		<i class="bi bi-ticket-perforated-fill text-danger fs-2 me-2"></i>
+		<h3 class="fw-bold text-uppercase m-0">Mã giảm giá độc quyền</h3>
+	</div>
+
+	<div class="row g-4 mb-5">
+		<div class="col-md-6 col-lg-4">
+			<div class="coupon-card d-flex h-100">
+				<div class="coupon-left col-4 p-3 text-center">
+					<i class="bi bi-truck fs-1 text-danger"></i>
+					<span class="fw-bold text-danger">FREESHIP</span>
+				</div>
+				<div class="col-8 p-3 d-flex flex-column justify-content-center">
+					<h5 class="fw-bold">Miễn phí vận chuyển</h5>
+					<p class="text-muted small mb-2">Cho đơn hàng từ 500k</p>
+					<div class="d-flex justify-content-between align-items-center">
+						<span class="badge bg-light text-dark border border-dashed">CODE: FREESHIP</span>
+						<button class="btn btn-sm btn-danger rounded-pill px-3" onclick="copyCode('FREESHIP')">Lưu</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="col-md-6 col-lg-4">
+			<div class="coupon-card d-flex h-100">
+				<div class="coupon-left col-4 p-3 text-center">
+					<i class="bi bi-percent fs-1 text-primary"></i>
+					<span class="fw-bold text-primary">-10%</span>
+				</div>
+				<div class="col-8 p-3 d-flex flex-column justify-content-center">
+					<h5 class="fw-bold">Giảm 10% toàn sàn</h5>
+					<p class="text-muted small mb-2">Tối đa 50k cho thành viên mới</p>
+					<div class="d-flex justify-content-between align-items-center">
+						<span class="badge bg-light text-dark border border-dashed">CODE: CHAO2025</span>
+						<button class="btn btn-sm btn-primary rounded-pill px-3" onclick="copyCode('CHAO2025')">Lưu</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="col-md-6 col-lg-4">
+			<div class="coupon-card d-flex h-100">
+				<div class="coupon-left col-4 p-3 text-center">
+					<i class="bi bi-gift fs-1 text-warning"></i>
+					<span class="fw-bold text-warning">QUÀ TẶNG</span>
+				</div>
+				<div class="col-8 p-3 d-flex flex-column justify-content-center">
+					<h5 class="fw-bold">Tặng Tất/Vớ cao cấp</h5>
+					<p class="text-muted small mb-2">Khi mua giày bất kỳ</p>
+					<div class="d-flex justify-content-between align-items-center">
+						<span class="badge bg-light text-dark border border-dashed">Tự động áp dụng</span>
+						<button class="btn btn-sm btn-warning text-white rounded-pill px-3">Chi tiết</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="p-3 mb-4 rounded-3 d-flex justify-content-between align-items-center" style="background: #fff0f0; border-left: 5px solid #ff0844;">
+		<div>
+			<h3 class="fw-bold text-danger m-0 text-uppercase"><i class="bi bi-fire me-2"></i>Sản phẩm đang giảm mạnh</h3>
+			<small class="text-muted">Nhanh tay số lượng có hạn!</small>
+		</div>
+		<a asp-action="Index" class="btn btn-outline-danger rounded-pill fw-bold">Xem tất cả <i class="bi bi-arrow-right"></i></a>
+	</div>
+
+	<div class="row g-4">
+		@if (Model != null && Model.Count > 0)
+		{
+			@foreach (var item in Model)
+			{
+				// Giả lập giá cũ cao hơn 30%
+				var oldPrice = item.Price * 1.3m;
+
+				<div class="col-md-3 col-sm-6">
+					<div class="card h-100 border-0 shadow-sm product-sale-card position-relative overflow-hidden rounded-4">
+						<div class="position-absolute top-0 start-0 bg-danger text-white px-3 py-1 fw-bold rounded-bottom-end" style="z-index: 2;">
+							-30%
+						</div>
+
+						<a asp-action="Details" asp-route-id="@item.Id" class="overflow-hidden">
+							<img src="/images/@item.Image" class="card-img-top" style="height: 280px; object-fit: cover;" alt="@item.Name"
+								                  onerror="this.src='https://dummyimage.com/300x400/dee2e6/6c757d.jpg';">
+						</a>
+
+						<div class="card-body text-center">
+							<h6 class="card-title text-truncate mb-1">
+								<a asp-action="Details" asp-route-id="@item.Id" class="text-decoration-none text-dark fw-bold">@item.Name</a>
+							</h6>
+							<small class="text-muted">@item.Category?.Name</small>
+
+							<div class="d-flex justify-content-center align-items-center gap-2 mt-2">
+								<span class="text-decoration-line-through text-muted small">@oldPrice.ToString("#,##0")đ</span>
+								<span class="text-danger fw-bold fs-5">@item.Price.ToString("#,##0")đ</span>
+							</div>
+
+							@* Thêm hiển thị Size *@
+							<div class="d-flex flex-wrap justify-content-center gap-1 mt-2 mb-1">
+								@if (!string.IsNullOrEmpty(item.Sizes))
+								{
+									var sizeList = item.Sizes.Split(',', StringSplitOptions.RemoveEmptyEntries).ToList();
+									foreach (var size in sizeList)
+									{
+										<span class="badge bg-light text-dark border p-1" style="font-size: 0.75rem;">@size.Trim()</span>
+									}
+								}
+								else
+								{
+									<span class="badge bg-light text-dark border p-1" style="font-size: 0.75rem;">Freesize</span>
+								}
+							</div>
+
+							<div class="progress mt-3 rounded-pill" style="height: 6px;">
+								<div class="progress-bar bg-danger" role="progressbar" style="width: 75%"></div>
+							</div>
+							<small class="text-danger fw-bold" style="font-size: 10px;">Đã bán 75%</small>
+						</div>
+
+						<div class="card-footer bg-white border-0 pb-4 pt-0">
+                            @if (userRole != "Admin")
+                            {
+							    <a asp-controller="Cart" asp-action="AddToCart" asp-route-id="@item.Id" class="btn btn-danger w-100 rounded-pill fw-bold shadow-sm">
+								    MUA NGAY
+							    </a>
+                            }
+						</div>
+					</div>
+				</div>
+			}
+		}
+	</div>
+</div>
+
+<script>
+	// Đếm ngược
+	setInterval(function() {
+		var s = document.getElementById("seconds");
+		var m = document.getElementById("minutes");
+		var h = document.getElementById("hours");
+
+		var sec = parseInt(s.innerText) - 1;
+		if (sec < 0) {
+			sec = 59;
+			var min = parseInt(m.innerText) - 1;
+			if (min < 0) {
+				min = 59;
+				var hour = parseInt(h.innerText) - 1;
+				if (hour < 0) hour = 23;
+				h.innerText = hour < 10 ? "0" + hour : hour;
+			}
+			m.innerText = min < 10 ? "0" + min : min;
+		}
+		s.innerText = sec < 10 ? "0" + sec : sec;
+	}, 1000);
+
+	// Copy mã
+	function copyCode(code) {
+		navigator.clipboard.writeText(code);
+		alert('Đã lưu mã: ' + code);
+	}
+</script>

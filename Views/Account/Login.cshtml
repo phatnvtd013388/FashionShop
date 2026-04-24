@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Đăng nhập";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-lg border-0 rounded-4 p-4">
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-uppercase text-primary">Đăng Nhập</h3>
+                    <p class="text-muted small">Chào mừng bạn quay trở lại!</p>
+                </div>
+
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger text-center small py-2">@ViewBag.Error</div>
+                }
+
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success text-center small py-2">@TempData["Success"]</div>
+                }
+
+                <form asp-action="Login" method="post">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold small">Email</label>
+                        <input type="email" name="email" class="form-control rounded-pill px-3" placeholder="Nhập email..." required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold small">Mật khẩu</label>
+                        <input type="password" name="password" class="form-control rounded-pill px-3" placeholder="Nhập mật khẩu..." required />
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4 px-1">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="keepLoggedIn" value="true" id="rememberMe">
+                            <label class="form-check-label small text-muted cursor-pointer" for="rememberMe">
+                                Ghi nhớ đăng nhập
+                            </label>
+                        </div>
+
+                        <a asp-controller="Account" asp-action="ForgotPassword" class="small text-decoration-none fw-bold text-danger">
+                            Quên mật khẩu?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill fw-bold py-2 shadow-sm">
+                        ĐĂNG NHẬP
+                    </button>
+                </form>
+
+                <div class="text-center mt-4 pt-3 border-top">
+                    <p class="small text-muted mb-0">Chưa có tài khoản?</p>
+                    <a asp-action="Register" class="fw-bold text-decoration-none">Đăng ký ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

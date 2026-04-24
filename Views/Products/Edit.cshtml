@@ -1,0 +1,151 @@
+﻿@model FashionShop.Models.Product
+@{
+    ViewData["Title"] = "Cập nhật sản phẩm";
+}
+
+<div class="container-fluid px-4 mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold text-dark mb-0">Cập nhật sản phẩm</h2>
+            <p class="text-muted small mb-0">Chỉnh sửa thông tin sản phẩm: <span class="fw-bold text-primary">@Model.Name</span></p>
+        </div>
+        <a asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4">
+            <i class="bi bi-arrow-left"></i> Quay lại
+        </a>
+    </div>
+
+    <form asp-action="Edit" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <input type="hidden" asp-for="Id" />
+        <input type="hidden" asp-for="Image" />
+
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0 rounded-4 mb-4">
+                    <div class="card-header bg-white py-3 border-bottom">
+                        <h6 class="mb-0 fw-bold text-primary"><i class="bi bi-pencil-square me-2"></i>Thông tin chi tiết</h6>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="form-floating mb-4">
+                            <input asp-for="Name" class="form-control fw-bold fs-5" placeholder="Tên sản phẩm" required />
+                            <label class="text-secondary">Tên sản phẩm</label>
+                            <span asp-validation-for="Name" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Mô tả sản phẩm</label>
+                            <textarea asp-for="Description" class="form-control bg-light" rows="8"></textarea>
+                            <span asp-validation-for="Description" class="text-danger small"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="card shadow-sm border-0 rounded-4 mb-4">
+                    <div class="card-header bg-white py-3">
+                        <h6 class="mb-0 fw-bold text-success"><i class="bi bi-sliders me-2"></i>Thiết lập</h6>
+                    </div>
+                    <div class="card-body p-4">
+                        <label class="form-label fw-bold text-secondary small text-uppercase">Giá bán (VNĐ)</label>
+                        <div class="input-group mb-4">
+                            <span class="input-group-text bg-light fw-bold">₫</span>
+                            <input asp-for="Price" type="number" class="form-control form-control-lg fw-bold text-danger" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Danh mục</label>
+                            <select asp-for="CategoryId" class="form-select form-select-lg" asp-items="ViewBag.CategoryId"></select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Danh sách Kích thước (Size)</label>
+                            <div id="sizeContainer" class="d-flex flex-wrap gap-2 mb-2"></div>
+                            <div class="input-group">
+                                <input type="text" id="newSizeInput" class="form-control" placeholder="VD: S, M, 39, 40" />
+                                <button type="button" class="btn btn-outline-secondary fw-bold" onclick="addSizeBtn()">+ Thêm</button>
+                            </div>
+                            <div id="hiddenSizeInputs"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div class="card-header bg-white py-3">
+                        <h6 class="mb-0 fw-bold text-info"><i class="bi bi-image me-2"></i>Hình ảnh</h6>
+                    </div>
+                    <div class="card-body text-center p-4">
+                        <p class="text-muted small mb-2">Nhấn vào ảnh để thay đổi</p>
+
+                        <div class="position-relative d-inline-block shadow-sm rounded-3 overflow-hidden border"
+                             style="cursor: pointer; width: 100%; height: 250px; background: #f8f9fa;"
+                             onclick="document.getElementById('fileInput').click();">
+
+                            <img id="preview" src="/images/@Model.Image"
+                                 class="w-100 h-100"
+                                 style="object-fit: contain;"
+                                 alt="Ảnh sản phẩm"
+                                 onerror="this.src='https://dummyimage.com/300x300/dee2e6/6c757d.jpg?text=Chua+co+anh';">
+
+                            <div class="position-absolute bottom-0 start-0 w-100 bg-dark bg-opacity-75 text-white py-2 small">
+                                <i class="bi bi-camera-fill"></i> Đổi ảnh mới
+                            </div>
+                        </div>
+
+                        <input type="file" id="fileInput" name="imageFile" class="d-none" accept="image/*"
+                               onchange="document.getElementById('preview').src = window.URL.createObjectURL(this.files[0])" />
+                    </div>
+                </div>
+
+                <div class="d-grid mt-4 gap-2">
+                    <button type="submit" class="btn btn-primary btn-lg rounded-pill shadow fw-bold">
+                        <i class="bi bi-save-fill me-2"></i> LƯU THAY ĐỔI
+                    </button>
+                    <a asp-action="Index" class="btn btn-light text-secondary rounded-pill">Hủy bỏ</a>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<script>
+    let sizes = '@Html.Raw(Model.Sizes ?? "")'.split(',').filter(s => s.trim() !== '');
+    
+    function renderSizes() {
+        const container = document.getElementById('sizeContainer');
+        const hiddenDiv = document.getElementById('hiddenSizeInputs');
+        container.innerHTML = '';
+        hiddenDiv.innerHTML = '';
+        sizes.forEach(s => {
+            container.innerHTML += `<div class="badge bg-primary d-flex align-items-center p-2 fs-6">${s} <i class="bi bi-x ms-2" style="cursor: pointer" onclick="removeSize('${s}')"></i></div>`;
+            hiddenDiv.innerHTML += `<input type="hidden" name="sizeList" value="${s}" />`;
+        });
+    }
+    
+    function addSizeBtn() {
+        const input = document.getElementById('newSizeInput');
+        const val = input.value.trim().toUpperCase();
+        if (val && !sizes.includes(val)) {
+            sizes.push(val);
+            input.value = '';
+            renderSizes();
+        }
+    }
+    
+    function removeSize(s) {
+        sizes = sizes.filter(x => x !== s);
+        renderSizes();
+    }
+    
+    document.getElementById('newSizeInput')?.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            addSizeBtn();
+        }
+    });
+    
+    // Initial render
+    renderSizes();
+</script>

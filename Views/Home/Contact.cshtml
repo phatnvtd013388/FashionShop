@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Liên hệ";
+}
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">LIÊN HỆ VỚI CHÚNG TÔI</h2>
+        <p class="text-muted">Chúng tôi luôn lắng nghe ý kiến của bạn</p>
+    </div>
+
+    <div class="row shadow-lg rounded overflow-hidden">
+        <div class="col-md-5 bg-dark text-white p-5">
+            <h4 class="fw-bold mb-4">Thông tin liên lạc</h4>
+            <p><i class="bi bi-geo-alt-fill me-2"></i> 123 Đường FPT, Hà Nội</p>
+            <p><i class="bi bi-envelope-fill me-2"></i> hotro@fashionshop.com</p>
+            <p><i class="bi bi-telephone-fill me-2"></i> 0905 123 456</p>
+
+            <hr class="my-4">
+
+            <h5 class="fw-bold">Giờ làm việc</h5>
+            <p>Thứ 2 - Thứ 6: 8h00 - 22h00</p>
+            <p>Cuối tuần: 9h00 - 21h00</p>
+        </div>
+
+        <div class="col-md-7 bg-white p-5">
+            <form>
+                <div class="row mb-3">
+                    <div class="col">
+                        <label>Họ tên</label>
+                        <input type="text" class="form-control" placeholder="Tên của bạn">
+                    </div>
+                    <div class="col">
+                        <label>Email</label>
+                        <input type="email" class="form-control" placeholder="Email">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label>Chủ đề</label>
+                    <input type="text" class="form-control" placeholder="Vấn đề cần hỗ trợ">
+                </div>
+                <div class="mb-3">
+                    <label>Nội dung</label>
+                    <textarea class="form-control" rows="4" placeholder="Nhập nội dung..."></textarea>
+                </div>
+                <button type="button" class="btn btn-primary px-5" onclick="alert('Cảm ơn bạn đã gửi phản hồi!')">GỬI NGAY</button>
+            </form>
+        </div>
+    </div>
+</div>

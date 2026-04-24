@@ -1,0 +1,122 @@
+﻿@model IEnumerable<FashionShop.Models.Order>
+@{
+    ViewData["Title"] = "Lịch sử đơn hàng";
+}
+
+<div class="container py-5">
+    <div class="d-flex align-items-center mb-5 pb-3 border-bottom">
+        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center shadow" style="width: 60px; height: 60px;">
+            <i class="bi bi-bag-check-fill fs-3"></i>
+        </div>
+        <div class="ms-3">
+            <h2 class="fw-bold mb-0 text-uppercase text-dark">Lịch sử đơn hàng</h2>
+            <p class="text-muted mb-0">Quản lý và theo dõi quá trình mua sắm của bạn</p>
+        </div>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                @foreach (var order in Model)
+                {
+                    <div class="card shadow-sm border-0 rounded-4 mb-5 overflow-hidden">
+
+                        <div class="card-header bg-white py-3 px-4 border-bottom d-flex flex-wrap justify-content-between align-items-center">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1">Mã đơn: #@order.Id</h6>
+                                <small class="text-muted"><i class="bi bi-calendar-event me-1"></i>Ngày đặt: @order.OrderDate?.ToString("dd/MM/yyyy HH:mm")</small>
+                            </div>
+
+                            <div class="mt-2 mt-md-0">
+                                @if (order.Status == "Pending" || order.Status == "Mới đặt")
+                                {
+                                    <span class="badge bg-warning text-dark px-3 py-2 rounded-pill border border-warning"><i class="bi bi-hourglass-split"></i> Chờ xử lý</span>
+                                }
+                                else if (order.Status == "Shipping" || order.Status == "Đang giao")
+                                {
+                                    <span class="badge bg-primary px-3 py-2 rounded-pill border border-primary"><i class="bi bi-truck"></i> Đang giao hàng</span>
+                                }
+                                else if (order.Status == "Completed" || order.Status == "Đã giao")
+                                {
+                                    <span class="badge bg-success px-3 py-2 rounded-pill border border-success"><i class="bi bi-check-circle-fill"></i> Giao thành công</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger px-3 py-2 rounded-pill border border-danger"><i class="bi bi-x-circle-fill"></i> @order.Status</span>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="card-body p-0 bg-light">
+                            @if (order.OrderDetails != null)
+                            {
+                                foreach (var detail in order.OrderDetails)
+                                {
+                                    <div class="p-3 border-bottom bg-white d-flex align-items-center">
+                                        <a asp-controller="Products" asp-action="Details" asp-route-id="@detail.ProductId" class="flex-shrink-0">
+                                            <img src="/images/@detail.Product?.Image"
+                                                 class="rounded border shadow-sm"
+                                                 style="width: 80px; height: 80px; object-fit: cover;"
+                                                 onerror="this.src='https://dummyimage.com/80x80/dee2e6/6c757d.jpg';" alt="Product">
+                                        </a>
+
+                                        <div class="ms-3 flex-grow-1">
+                                            <h6 class="fw-bold mb-1">
+                                                <a asp-controller="Products" asp-action="Details" asp-route-id="@detail.ProductId" class="text-decoration-none text-dark">
+                                                    @detail.Product?.Name
+                                                </a>
+                                            </h6>
+                                            <p class="text-muted small mb-0">Phân loại: @detail.Product?.Category?.Name</p>
+                                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                                <span class="text-dark small">x @detail.Quantity</span>
+                                                <span class="text-danger fw-bold">@detail.Price?.ToString("#,##0") đ</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="ms-3">
+                                            <a asp-controller="Products" asp-action="Details" asp-route-id="@detail.ProductId"
+                                               class="btn btn-outline-danger btn-sm rounded-pill px-3 shadow-sm" title="Xem để mua lại">
+                                                <i class="bi bi-cart-plus"></i> Mua lại
+                                            </a>
+                                        </div>
+                                    </div>
+                                }
+                            }
+                        </div>
+
+                        <div class="card-footer bg-white py-3 px-4">
+                            <div class="d-flex justify-content-end align-items-center mb-3">
+                                <span class="text-muted me-3">Tổng thành tiền:</span>
+                                <span class="fs-4 fw-bold text-danger">@order.TotalAmount?.ToString("#,##0") đ</span>
+                            </div>
+
+                            <hr class="text-muted opacity-25">
+
+                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                <p class="text-muted small mb-0 fst-italic">
+                                    <i class="bi bi-info-circle"></i> Cần hỗ trợ về đơn hàng này? Hãy liên hệ ngay với chúng tôi.
+                                </p>
+
+                                <a asp-controller="Home" asp-action="Contact" class="btn btn-primary rounded-pill px-4 shadow-sm">
+                                    <i class="bi bi-chat-dots-fill me-2"></i> Liên hệ Shop / Gửi phản hồi
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="text-center py-5 bg-light rounded-4 border border-dashed m-3">
+            <i class="bi bi-cart-x fs-1 text-secondary opacity-50"></i>
+            <h4 class="fw-bold text-secondary mt-3">Chưa có đơn hàng nào</h4>
+            <p class="text-muted">Bạn chưa mua sắm tại Fashion Shop. Hãy dạo một vòng nhé!</p>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-dark rounded-pill px-5 mt-2 shadow">
+                KHÁM PHÁ NGAY
+            </a>
+        </div>
+    }
+</div>

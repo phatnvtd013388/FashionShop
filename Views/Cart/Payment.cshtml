@@ -1,0 +1,124 @@
+@model FashionShop.Models.Order
+@{
+    ViewData["Title"] = "Thanh toán đơn hàng";
+    var finalAmount = (int)(Model.TotalAmount ?? 0);
+    var qrUrl = $"https://img.vietqr.io/image/MB-0774557312-compact2.png?amount={finalAmount}&addInfo=THANH TOAN DH {Model.Id}&accountName=NGUYEN VIET PHAT";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h4 class="fw-bold mb-0 text-uppercase">Thanh toán chuyển khoản</h4>
+                    <p class="mb-0 small opacity-75">Quét mã QR để hoàn tất đặt hàng</p>
+                </div>
+                <div class="card-body p-4 text-center">
+                    <div class="mb-4">
+                        <img src="@qrUrl" class="img-fluid border rounded-3 shadow-sm" style="max-width: 280px;" alt="VietQR">
+                    </div>
+
+                    <div class="bg-light rounded-3 p-3 mb-4 text-start">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">Mã đơn hàng:</span>
+                            <span class="fw-bold text-dark">#@Model.Id</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">Số tiền cần trả:</span>
+                            <span class="fw-bold text-danger fs-5">@Model.TotalAmount?.ToString("#,##0") đ</span>
+                        </div>
+                        <hr>
+                        <div class="small mb-1"><span class="text-muted">Ngân hàng:</span> <strong>MB Bank</strong></div>
+                        <div class="small mb-1"><span class="text-muted">Số tài khoản:</span> <strong>0774 557 312</strong></div>
+                        <div class="small mb-0"><span class="text-muted">Chủ tài khoản:</span> <strong>NGUYEN VIET PHAT</strong></div>
+                    </div>
+
+                    <div class="alert alert-info small mb-4">
+                        <i class="bi bi-info-circle-fill me-2"></i>
+                        Vui lòng giữ nguyên nội dung chuyển khoản để hệ thống xác nhận nhanh nhất.
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <div id="payment-status" class="text-center mb-4">
+                            <div class="spinner-border text-primary mb-2" role="status" style="width: 3rem; height: 3rem;"></div>
+                            <div class="fw-bold text-dark h5 mb-1">Đang chờ thanh toán...</div>
+                            <div class="text-muted small">Vui lòng không tắt trình duyệt cho đến khi nhận được thông báo thành công.</div>
+                        </div>
+
+                        <div class="bg-dark text-white rounded-4 p-3 mb-4 text-center shadow-sm">
+                            <div class="small opacity-75 mb-1">Thời gian thanh toán còn lại</div>
+                            <div id="countdown" class="display-6 fw-bold font-monospace text-warning">05:00</div>
+                        </div>
+
+                        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary rounded-pill py-2">
+                            <i class="bi bi-arrow-left me-2"></i>Hủy giao dịch
+                        </a>
+                    </div>
+                </div>
+                <div class="card-footer bg-light border-top-0 py-3 text-center">
+                    <span class="text-muted small"><i class="bi bi-shield-lock-fill me-1 text-success"></i> Kết nối bảo mật SSL 256-bit</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // 1. Đồng hồ đếm ngược 5 phút
+        let timeLeft = 300; // 5 phút = 300 giây
+        const countdownElement = document.getElementById('countdown');
+
+        const timer = setInterval(function() {
+            let minutes = Math.floor(timeLeft / 60);
+            let seconds = timeLeft % 60;
+
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            seconds = seconds < 10 ? '0' + seconds : seconds;
+
+            countdownElement.innerHTML = minutes + ':' + seconds;
+
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                clearInterval(checkStatus);
+                document.getElementById('payment-status').innerHTML = 
+                    '<div class="text-danger fw-bold h5"><i class="bi bi-exclamation-triangle-fill me-2"></i>Đã hết thời gian thanh toán!</div>';
+                countdownElement.classList.replace('text-warning', 'text-danger');
+            }
+            timeLeft--;
+        }, 1000);
+
+        // 2. Tự động kiểm tra trạng thái thanh toán mỗi 3 giây
+        const checkStatus = setInterval(function () {
+            fetch('/Cart/CheckPaymentStatus/@Model.Id')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === "Thanh toán thành công") {
+                        clearInterval(checkStatus);
+                        clearInterval(timer);
+                        
+                        document.getElementById('payment-status').innerHTML = 
+                            '<div class="text-success fw-bold h5 bounce-in"><i class="bi bi-check-circle-fill me-2"></i>THANH TOÁN THÀNH CÔNG!</div>' +
+                            '<div class="text-muted small">Hệ thống đang chuyển hướng bạn về trang chủ...</div>';
+                        
+                        setTimeout(function() {
+                            window.location.href = '/Cart/CheckoutSuccess';
+                        }, 2500);
+                    }
+                })
+                .catch(err => console.error('Lỗi kiểm tra thanh toán:', err));
+        }, 3000);
+    </script>
+
+    <style>
+        .bounce-in {
+            animation: bounceIn 0.8s cubic-bezier(0.36, 0, 0.66, -0.56) both;
+        }
+        @@keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); opacity: 1; }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); }
+        }
+    </style>
+}

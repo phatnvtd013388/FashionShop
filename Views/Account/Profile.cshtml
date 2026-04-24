@@ -1,0 +1,68 @@
+﻿@model FashionShop.Models.Customer
+@{
+    ViewData["Title"] = "Hồ sơ cá nhân";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+                <div class="card-header bg-primary text-white p-4 text-center">
+                    <div class="bg-white text-primary rounded-circle d-inline-flex align-items-center justify-content-center shadow-sm mb-2" style="width: 70px; height: 70px;">
+                        <i class="bi bi-person-fill fs-1"></i>
+                    </div>
+                    <h4 class="fw-bold m-0">@Model.Fullname</h4>
+                    <span class="badge bg-warning text-dark mt-2">Thành viên thân thiết</span>
+                </div>
+
+                <div class="card-body p-4">
+
+                    @if (TempData["Warning"] != null)
+                    {
+                        <div class="alert alert-warning alert-dismissible fade show border-0 shadow-sm" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i> <strong>Lưu ý:</strong> @TempData["Warning"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    }
+                    @if (TempData["SuccessMsg"] != null)
+                    {
+                        <div class="alert alert-success"><i class="bi bi-check-circle me-2"></i> @TempData["SuccessMsg"]</div>
+                    }
+
+                    <form asp-action="UpdateProfile" method="post">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-muted">Email đăng nhập</label>
+                                <input type="text" value="@Model.Email" class="form-control bg-light" readonly>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-muted">Họ và tên</label>
+                                <input type="text" name="fullName" value="@Model.Fullname" class="form-control" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-muted">Số điện thoại</label>
+                                <input type="tel" name="phoneNumber" value="@Model.PhoneNumber" class="form-control" placeholder="Chưa cập nhật...">
+                            </div>
+
+                            <div class="col-md-12">
+                                <label class="form-label fw-bold small text-muted">Địa chỉ nhận hàng</label>
+                                <textarea name="address" class="form-control" rows="2" placeholder="Số nhà, tên đường, phường/xã...">@Model.Address</textarea>
+                            </div>
+
+                            <div class="col-md-12">
+                                <hr class="my-3">
+                                <label class="form-label fw-bold small text-danger">Đổi mật khẩu (Bỏ trống nếu không đổi)</label>
+                                <input type="password" name="newPassword" class="form-control" placeholder="Nhập mật khẩu mới...">
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn btn-primary px-5 rounded-pill fw-bold shadow">LƯU CẬP NHẬT</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

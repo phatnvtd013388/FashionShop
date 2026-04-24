@@ -1,0 +1,41 @@
+﻿@model FashionShop.Models.Product
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+        <div class="card shadow border-danger">
+            <div class="card-header bg-danger text-white text-center">
+                <h3 class="mb-0"><i class="bi bi-exclamation-triangle-fill"></i> XÁC NHẬN XÓA</h3>
+            </div>
+            <div class="card-body text-center p-5">
+
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-warning text-dark fw-bold">
+                        <i class="bi bi-x-circle-fill text-danger"></i> @ViewBag.Error
+                    </div>
+                }
+                <h5 class="text-muted mb-4">Bạn có chắc chắn muốn xóa sản phẩm này không?</h5>
+
+                <img src="/images/@Model.Image" class="rounded mb-3 shadow-sm" width="150"
+                     onerror="this.src='https://dummyimage.com/150/dee2e6/6c757d.jpg';">
+
+                <h2 class="fw-bold text-primary">@Model.Name</h2>
+                <p class="text-danger fs-4 fw-bold">@Model.Price.ToString("#,##0") đ</p>
+
+                <form asp-action="Delete" class="mt-4">
+                    <input type="hidden" asp-for="Id" />
+
+                    @if (ViewBag.Error == null)
+                    {
+                        <button type="submit" class="btn btn-danger btn-lg px-5">XÓA NGAY</button>
+                    }
+
+                    <a asp-action="Index" class="btn btn-secondary btn-lg px-5">Quay lại</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

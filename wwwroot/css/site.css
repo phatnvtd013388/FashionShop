@@ -1,0 +1,153 @@
+﻿/* 1. IMPORT FONT CHỮ HIỆN ĐẠI (GOOGLE FONTS) */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap');
+
+/* 2. KHAI BÁO BẢNG MÀU CHUẨN (THEME) */
+:root {
+    --primary-color: #212529; /* Đen nhám (Header, Footer, Text chính) */
+    --accent-color: #e63946; /* Đỏ đô (Nút mua, Giá tiền, Sale) */
+    --bg-light: #f8f9fa; /* Màu nền xám rất nhạt */
+    --text-muted: #6c757d; /* Màu chữ phụ */
+    --gold-accent: #d4a373; /* Màu vàng nhẹ cho các đường viền/icon */
+}
+
+/* 3. THIẾT LẬP CHUNG TOÀN TRANG */
+body {
+    font-family: 'Manrope', sans-serif; /* Font chữ sang trọng */
+    color: var(--primary-color);
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+    color: var(--primary-color);
+}
+
+    a:hover {
+        color: var(--accent-color);
+    }
+
+/* 4. THANH MENU (HEADER) */
+.navbar-custom {
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); /* Đổ bóng nhẹ */
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin: 0 10px;
+    color: var(--primary-color) !important;
+}
+
+    .nav-link:hover {
+        color: var(--accent-color) !important;
+    }
+
+/* 5. NÚT BẤM (BUTTONS) - ĐỒNG BỘ TOÀN WEB */
+/* Nút chính (Mua hàng, Lưu...) */
+.btn-primary, .btn-success, .btn-dark {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    border-radius: 50px; /* Bo tròn viên thuốc */
+    padding: 10px 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+    .btn-primary:hover, .btn-success:hover, .btn-dark:hover {
+        background-color: var(--accent-color); /* Rê chuột vào chuyển màu Đỏ */
+        border-color: var(--accent-color);
+        transform: translateY(-2px); /* Hiệu ứng nổi lên */
+        box-shadow: 0 8px 15px rgba(230, 57, 70, 0.2);
+    }
+
+/* Nút phụ (Quay lại, Chi tiết...) */
+.btn-outline-secondary, .btn-light, .btn-white {
+    border-radius: 50px;
+    font-weight: 600;
+    border: 2px solid #eee;
+}
+
+    .btn-outline-secondary:hover {
+        background-color: var(--primary-color);
+        color: #fff;
+        border-color: var(--primary-color);
+    }
+
+/* 6. THẺ SẢN PHẨM (CARD) */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    }
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: 700;
+}
+
+/* 7. FORM NHẬP LIỆU (INPUT) */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    background-color: var(--bg-light);
+}
+
+    .form-control:focus {
+        box-shadow: none;
+        border-color: var(--primary-color);
+        background-color: #fff;
+    }
+
+/* 8. FOOTER (CHÂN TRANG) */
+footer {
+    background-color: #111 !important; /* Đen tuyền */
+    color: #bbb !important;
+}
+
+    footer h5 {
+        color: #fff;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    footer a {
+        color: #bbb;
+    }
+
+        footer a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+/* 9. CÁC ELEMENT KHÁC */
+.text-danger {
+    color: var(--accent-color) !important;
+}
+/* Ghi đè màu đỏ mặc định */
+.badge {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}

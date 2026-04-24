@@ -1,0 +1,8 @@
+﻿C:\Program Files\dotnet\sdk\9.0.308\Microsoft.Common.CurrentVersion.targets(5394,5): error MSB3027: Could not copy "C:\Users\vietp\Downloads\FashionShop\FashionShop\obj\Debug\net8.0\apphost.exe" to "bin\Debug\net8.0\FashionShop.exe". Exceeded retry count of 10. Failed. The file is locked by: "FashionShop (15476)" [C:\Users\vietp\Downloads\FashionShop\FashionShop\FashionShop.csproj]
+C:\Program Files\dotnet\sdk\9.0.308\Microsoft.Common.CurrentVersion.targets(5394,5): error MSB3021: Unable to copy file "C:\Users\vietp\Downloads\FashionShop\FashionShop\obj\Debug\net8.0\apphost.exe" to "bin\Debug\net8.0\FashionShop.exe". The process cannot access the file 'C:\Users\vietp\Downloads\FashionShop\FashionShop\bin\Debug\net8.0\FashionShop.exe' because it is being used by another process. [C:\Users\vietp\Downloads\FashionShop\FashionShop\FashionShop.csproj]
+
+Build FAILED.
+    10 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:12.42

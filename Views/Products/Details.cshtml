@@ -1,0 +1,87 @@
+﻿@model FashionShop.Models.Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="container-fluid px-4 mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold text-dark mb-0">Chi tiết sản phẩm</h2>
+            <p class="text-muted small mb-0">Xem thông tin đầy đủ của sản phẩm: <span class="fw-bold text-primary">@Model.Name</span></p>
+        </div>
+        <div>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning rounded-pill px-4 fw-bold text-dark shadow-sm me-2">
+                <i class="bi bi-pencil-square"></i> Chỉnh sửa
+            </a>
+            <a asp-action="Index" class="btn btn-outline-secondary rounded-pill px-4 fw-bold">
+                <i class="bi bi-arrow-left"></i> Quay lại
+            </a>
+        </div>
+    </div>
+
+    <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+        <div class="card-body p-0">
+            <div class="row g-0">
+                <div class="col-md-5 bg-light d-flex align-items-center justify-content-center p-5 border-end">
+                    <div class="position-relative shadow-lg rounded-3 overflow-hidden bg-white p-2">
+                        <img src="/images/@Model.Image"
+                             class="img-fluid rounded"
+                             style="max-height: 400px; object-fit: contain;"
+                             alt="@Model.Name"
+                             onerror="this.src='https://dummyimage.com/400x400/dee2e6/6c757d.jpg?text=No+Image';">
+                    </div>
+                </div>
+
+                <div class="col-md-7 p-5">
+                    <h5 class="text-uppercase text-muted fw-bold small mb-2">
+                        <i class="bi bi-tag-fill me-1"></i> @Model.Category?.Name
+                    </h5>
+
+                    <h1 class="fw-bold text-dark mb-3">@Model.Name</h1>
+
+                    <div class="mb-4">
+                        <span class="display-6 fw-bold text-danger">@Model.Price.ToString("#,##0") đ</span>
+                        <span class="badge bg-success ms-2 rounded-pill px-3 align-middle">Đang bán</span>
+                    </div>
+
+                    <hr class="text-muted opacity-25 my-4">
+
+                    <div class="mb-4">
+                        <h6 class="fw-bold text-uppercase text-secondary small mb-3">
+                            <i class="bi bi-rulers me-2"></i>Kích thước (Size)
+                        </h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            @if (!string.IsNullOrEmpty(Model.Sizes))
+                            {
+                                foreach (var size in Model.Sizes.Split(','))
+                                {
+                                    <span class="badge border border-primary text-primary px-3 py-2 fs-6" style="background: #e8f0fe">@size</span>
+                                }
+                            }
+                            else
+                            {
+                                <span class="badge bg-light text-dark border px-3 py-2 fs-6"><i class="bi bi-check2-circle text-success"></i> Freesize</span>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h6 class="fw-bold text-uppercase text-secondary small mb-3">
+                            <i class="bi bi-file-text me-2"></i>Mô tả sản phẩm
+                        </h6>
+                        <div class="p-4 bg-light rounded-3 border border-dashed">
+                            <p class="text-dark mb-0" style="white-space: pre-line; line-height: 1.6;">
+                                @(Model.Description ?? "Chưa có mô tả cho sản phẩm này.")
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center text-muted small mt-5">
+                        <i class="bi bi-info-circle me-2"></i>
+                        <span>Mã sản phẩm hệ thống: <strong>#@Model.Id</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

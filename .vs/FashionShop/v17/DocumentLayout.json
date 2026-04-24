@@ -1,0 +1,767 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\home\\promotions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\home\\promotions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\cart\\checkoutsuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\cart\\checkoutsuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\fashionshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\fashionshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vietp\\AppData\\Local\\Temp\\oqkgjcfh..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vietp\\AppData\\Local\\Temp\\pdv1hexs..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vietp\\AppData\\Local\\Temp\\i5luyue1..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\paginatedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\migrations\\20251209102323_updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:migrations\\20251209102323_updateinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|c:\\users\\vietp\\downloads\\fashionshop\\fashionshop\\migrations\\20251209103747_updatenewcolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B69749B6-D08C-4D1D-A17A-FE761D5071A1}|FashionShop.csproj|solutionrelative:migrations\\20251209103747_updatenewcolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAswLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:12:13.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Promotions.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Promotions.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Promotions.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Promotions.cshtml",
+              "RelativeToolTip": "Views\\Home\\Promotions.cshtml",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAswAoBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T11:01:37.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:32:11.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\MyOrders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\MyOrders.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\MyOrders.cshtml",
+              "RelativeToolTip": "Views\\Account\\MyOrders.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAHAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T11:09:29.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:56:51.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAswDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T11:20:33.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowFoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T08:10:31.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAADwv3AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:32:54.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAswCYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T10:01:30.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckoutSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\CheckoutSuccess.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\CheckoutSuccess.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\CheckoutSuccess.cshtml",
+              "RelativeToolTip": "Views\\Cart\\CheckoutSuccess.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:17:46.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAYwNEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:13:00.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:31:25.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T11:24:56.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FashionShopDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\FashionShopDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\FashionShopDbContext.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\FashionShopDbContext.cs",
+              "RelativeToolTip": "Models\\FashionShopDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewBcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:25:05.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Details.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAvwIIAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:32:43.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:14:12.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T11:27:59.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAYwE8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T09:50:59.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:40:09.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAYwJkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T09:51:25.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:39:07.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:38:46.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAYwHAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:35:03.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAANYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:29:22.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T09:26:31.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:13:48.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Report\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Report\\Index.cshtml",
+              "RelativeToolTip": "Views\\Report\\Index.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAiwLgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T11:25:35.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "oqkgjcfh..sql",
+              "DocumentMoniker": "C:\\Users\\vietp\\AppData\\Local\\Temp\\oqkgjcfh..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\oqkgjcfh..sql",
+              "ToolTip": "C:\\Users\\vietp\\AppData\\Local\\Temp\\oqkgjcfh..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\oqkgjcfh..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T01:58:20.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "i5luyue1..sql",
+              "DocumentMoniker": "C:\\Users\\vietp\\AppData\\Local\\Temp\\i5luyue1..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\i5luyue1..sql",
+              "ToolTip": "C:\\Users\\vietp\\AppData\\Local\\Temp\\i5luyue1..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\i5luyue1..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-11T14:45:20.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "pdv1hexs..sql",
+              "DocumentMoniker": "C:\\Users\\vietp\\AppData\\Local\\Temp\\pdv1hexs..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\pdv1hexs..sql",
+              "ToolTip": "C:\\Users\\vietp\\AppData\\Local\\Temp\\pdv1hexs..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\pdv1hexs..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-12T01:40:08.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T14:33:53.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T14:33:33.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T10:00:00.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAC4BAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:51:28.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251209102323_UpdateInfo.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Migrations\\20251209102323_UpdateInfo.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251209102323_UpdateInfo.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Migrations\\20251209102323_UpdateInfo.cs",
+              "RelativeToolTip": "Migrations\\20251209102323_UpdateInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:23:23.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20251209103747_UpdateNewColumns.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Migrations\\20251209103747_UpdateNewColumns.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251209103747_UpdateNewColumns.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Migrations\\20251209103747_UpdateNewColumns.cs",
+              "RelativeToolTip": "Migrations\\20251209103747_UpdateNewColumns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:37:47.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PaginatedList.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\PaginatedList.cs",
+              "RelativeDocumentMoniker": "Models\\PaginatedList.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\PaginatedList.cs",
+              "RelativeToolTip": "Models\\PaginatedList.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:40:31.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAcwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-06T10:45:43.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T10:11:32.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:38:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T08:12:34.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T08:11:24.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:51:32.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:38:59.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T09:59:43.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T11:13:33.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\vietp\\Downloads\\FashionShop\\FashionShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:50:16.907Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

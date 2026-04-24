@@ -1,0 +1,185 @@
+@model dynamic
+@{
+    ViewData["Title"] = "Báo cáo thống kê";
+}
+
+<div class="container-fluid px-4 mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold text-dark mb-0">Tổng Quan Kinh Doanh</h2>
+            <p class="text-muted small mb-0">Cập nhật số liệu mới nhất đến: <span class="fw-bold text-primary">@DateTime.Now.ToString("dd/MM/yyyy HH:mm")</span></p>
+        </div>
+        <div>
+            <a asp-controller="Report" asp-action="ExportExcel" class="btn btn-white border shadow-sm rounded-pill me-2 px-3 fw-bold text-success">
+                <i class="bi bi-file-earmark-spreadsheet-fill me-2"></i> Xuất Excel
+            </a>
+
+            <button class="btn btn-primary rounded-pill shadow px-3 fw-bold" onclick="location.reload()">
+                <i class="bi bi-arrow-clockwise me-2"></i> Làm mới
+            </button>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-xl-3 col-md-6">
+            <div class="card text-white border-0 shadow-sm rounded-4 h-100 overflow-hidden position-relative"
+                 style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                <div class="card-body p-4 position-relative" style="z-index: 2;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="text-white-50 fw-bold text-uppercase mb-1 small">Tổng Doanh Thu</p>
+                            <h2 class="fw-bold mb-0">@ViewBag.DoanhThu?.ToString("#,##0") đ</h2>
+                            <small class="text-white-50"><i class="bi bi-graph-up-arrow"></i> +12% tháng này</small>
+                        </div>
+                        <div class="bg-white bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-currency-dollar fs-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <i class="bi bi-wallet2 position-absolute" style="font-size: 8rem; right: -20px; bottom: -30px; opacity: 0.15; z-index: 1;"></i>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card text-white border-0 shadow-sm rounded-4 h-100 overflow-hidden position-relative"
+                 style="background: linear-gradient(135deg, #3a7bd5 0%, #3a6073 100%);">
+                <div class="card-body p-4 position-relative" style="z-index: 2;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="text-white-50 fw-bold text-uppercase mb-1 small">Tổng Đơn Hàng</p>
+                            <h2 class="fw-bold mb-0">@ViewBag.DonHang</h2>
+                            <small class="text-white-50"><i class="bi bi-box-seam"></i> Đơn hàng đã đặt</small>
+                        </div>
+                        <div class="bg-white bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-cart-check-fill fs-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <i class="bi bi-cart4 position-absolute" style="font-size: 8rem; right: -20px; bottom: -30px; opacity: 0.15; z-index: 1;"></i>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card text-white border-0 shadow-sm rounded-4 h-100 overflow-hidden position-relative"
+                 style="background: linear-gradient(135deg, #ff9966 0%, #ff5e62 100%);">
+                <div class="card-body p-4 position-relative" style="z-index: 2;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="text-white-50 fw-bold text-uppercase mb-1 small">Sản Phẩm Tồn Kho</p>
+                            <h2 class="fw-bold mb-0">@ViewBag.SanPham</h2>
+                            <small class="text-white-50"><i class="bi bi-tags-fill"></i> Mẫu mã đa dạng</small>
+                        </div>
+                        <div class="bg-white bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-ui-checks-grid fs-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <i class="bi bi-bag-fill position-absolute" style="font-size: 8rem; right: -20px; bottom: -30px; opacity: 0.15; z-index: 1;"></i>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card text-white border-0 shadow-sm rounded-4 h-100 overflow-hidden position-relative"
+                 style="background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);">
+                <div class="card-body p-4 position-relative" style="z-index: 2;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <p class="text-white-50 fw-bold text-uppercase mb-1 small">Thành Viên</p>
+                            <h2 class="fw-bold mb-0">@ViewBag.KhachHang</h2>
+                            <small class="text-white-50"><i class="bi bi-people-fill"></i> Khách hàng thân thiết</small>
+                        </div>
+                        <div class="bg-white bg-opacity-25 rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                            <i class="bi bi-person-heart fs-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <i class="bi bi-person-lines-fill position-absolute" style="font-size: 8rem; right: -20px; bottom: -30px; opacity: 0.15; z-index: 1;"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8 mb-4">
+            <div class="card shadow-sm border-0 rounded-4 h-100">
+                <div class="card-header bg-white py-3 border-0">
+                    <h6 class="m-0 fw-bold text-primary"><i class="bi bi-bar-chart-line-fill me-2"></i>Mục tiêu doanh thu (Tháng 12)</h6>
+                </div>
+                <div class="card-body">
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-secondary small">Doanh thu Online</span>
+                            <span class="fw-bold text-success small">80%</span>
+                        </div>
+                        <div class="progress rounded-pill" style="height: 10px;">
+                            <div class="progress-bar bg-success" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-secondary small">Doanh thu tại Quầy</span>
+                            <span class="fw-bold text-info small">50%</span>
+                        </div>
+                        <div class="progress rounded-pill" style="height: 10px;">
+                            <div class="progress-bar bg-info" style="width: 50%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-secondary small">Khách hàng mới</span>
+                            <span class="fw-bold text-warning small">65%</span>
+                        </div>
+                        <div class="progress rounded-pill" style="height: 10px;">
+                            <div class="progress-bar bg-warning" style="width: 65%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="fw-bold text-secondary small">Tỉ lệ hoàn đơn</span>
+                            <span class="fw-bold text-danger small">5% (Tốt)</span>
+                        </div>
+                        <div class="progress rounded-pill" style="height: 10px;">
+                            <div class="progress-bar bg-danger" style="width: 5%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-4">
+            <div class="card shadow-sm border-0 rounded-4 h-100">
+                <div class="card-header bg-white py-3 border-0">
+                    <h6 class="m-0 fw-bold text-dark"><i class="bi bi-pie-chart-fill me-2"></i>Trạng thái xử lý</h6>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0">
+                            <span><i class="bi bi-circle-fill text-warning small me-2"></i>Mới đặt hàng</span>
+                            <span class="badge bg-warning text-dark rounded-pill">@ViewBag.Status_Moi</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0">
+                            <span><i class="bi bi-circle-fill text-primary small me-2"></i>Đang đóng gói</span>
+                            <span class="badge bg-primary rounded-pill">@ViewBag.Status_DongGoi</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0">
+                            <span><i class="bi bi-circle-fill text-info small me-2"></i>Đang giao hàng</span>
+                            <span class="badge bg-info rounded-pill">@ViewBag.Status_GiaoHang</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0">
+                            <span><i class="bi bi-circle-fill text-success small me-2"></i>Giao thành công</span>
+                            <span class="badge bg-success rounded-pill">@ViewBag.Status_ThanhCong</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center border-0 px-0">
+                            <span><i class="bi bi-circle-fill text-danger small me-2"></i>Đơn hủy</span>
+                            <span class="badge bg-danger rounded-pill">@ViewBag.Status_Huy</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

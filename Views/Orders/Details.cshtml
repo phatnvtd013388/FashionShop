@@ -1,0 +1,150 @@
+@model FashionShop.Models.Order
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+
+            <div class="mb-4">
+                <a href="javascript:history.back()" class="btn btn-outline-secondary rounded-pill px-4 fw-bold">
+                    <i class="bi bi-arrow-left me-2"></i> Quay lại danh sách
+                </a>
+            </div>
+
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden" id="invoice">
+                <div class="card-header bg-white p-5 border-bottom">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h1 class="fw-bold text-primary text-uppercase mb-1">Hóa đơn</h1>
+                            <p class="text-muted mb-0">Mã đơn: <strong>#@Model.Id</strong></p>
+                        </div>
+                        <div class="text-end">
+                            <h4 class="fw-bold text-dark">FASHION SHOP</h4>
+                            <p class="mb-0 small text-muted">Ngày đặt: @(Model.OrderDate?.ToString("dd/MM/yyyy HH:mm"))</p>
+
+                            <div class="mt-2">
+                                @if (Model.Status == "Mới đặt")
+                                {
+                                    <span class="badge bg-warning text-dark px-3 py-2 rounded-pill text-uppercase">Chờ xử lý</span>
+                                }
+                                else if (Model.Status == "Đang giao")
+                                {
+                                    <span class="badge bg-primary px-3 py-2 rounded-pill text-uppercase">Đang giao hàng</span>
+                                }
+                                else if (Model.Status == "Đã giao")
+                                {
+                                    <span class="badge bg-success px-3 py-2 rounded-pill text-uppercase">Đã hoàn thành</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger px-3 py-2 rounded-pill text-uppercase">@Model.Status</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body p-5">
+                    <div class="row mb-5">
+                        <div class="col-sm-6 mb-3 mb-sm-0">
+                            <h6 class="text-uppercase text-muted fw-bold small mb-3">Nhà cung cấp:</h6>
+                            <h5 class="fw-bold text-primary">Fashion Shop Store</h5>
+                            <ul class="list-unstyled text-muted small">
+                                <li><i class="bi bi-geo-alt me-2"></i>123 Đường FPT Polytechnic, Hà Nội</li>
+                                <li><i class="bi bi-telephone me-2"></i>0905 123 456</li>
+                                <li><i class="bi bi-envelope me-2"></i>hotro@fashionshop.com</li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6 text-sm-end">
+                            <h6 class="text-uppercase text-muted fw-bold small mb-3">Khách hàng:</h6>
+                            <h5 class="fw-bold text-dark">@Model.Customer?.Fullname</h5>
+                            <ul class="list-unstyled text-muted small">
+                                <li><i class="bi bi-envelope me-2"></i>@Model.Customer?.Email</li>
+                                <li><i class="bi bi-person-badge me-2"></i>Thành viên thân thiết</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive mb-5">
+                        <table class="table table-borderless align-middle">
+                            <thead class="bg-light text-uppercase small fw-bold text-muted">
+                                <tr>
+                                    <th scope="col" style="width: 5%">#</th>
+                                    <th scope="col" style="width: 50%">Sản phẩm</th>
+                                    <th scope="col" class="text-center" style="width: 15%">Số lượng</th>
+                                    <th scope="col" class="text-end" style="width: 15%">Đơn giá</th>
+                                    <th scope="col" class="text-end" style="width: 15%">Thành tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody class="border-top">
+                                @{
+                                    int i = 1;
+                                }
+                                @foreach (var item in Model.OrderDetails)
+                                {
+                                    <tr>
+                                        <th scope="row">@i</th>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                <img src="/images/@item.Product?.Image" class="rounded border me-3" width="50" height="50" style="object-fit: cover;" onerror="this.src='https://dummyimage.com/50x50/dee2e6/6c757d.jpg';">
+                                                <div>
+                                                    <span class="fw-bold text-dark">@item.Product?.Name</span>
+                                                    <br>
+                                                    <small class="text-muted">Danh mục: @item.Product?.Category?.Name</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="text-center fw-bold">@item.Quantity</td>
+                                        <td class="text-end text-muted">@item.Price?.ToString("#,##0") đ</td>
+                                        <td class="text-end fw-bold text-dark">@((item.Price * item.Quantity)?.ToString("#,##0")) đ</td>
+                                    </tr>
+                                    i++;
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <p class="fw-bold mb-2 small text-uppercase">Ghi chú đơn hàng:</p>
+                                <p class="text-muted small fst-italic mb-0">
+                                    Đơn hàng đã bao gồm thuế VAT. Vui lòng kiểm tra kỹ sản phẩm trước khi nhận hàng.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-5 ms-auto">
+                            <table class="table table-borderless table-sm">
+                                <tbody>
+                                    <tr>
+                                        <td class="text-muted">Tạm tính:</td>
+                                        <td class="text-end fw-bold">@(Model.TotalAmount?.ToString("#,##0")) đ</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="text-muted">Phí vận chuyển:</td>
+                                        <td class="text-end text-success fw-bold">0 đ (Free)</td>
+                                    </tr>
+                                    <tr class="border-top">
+                                        <td class="fs-5 fw-bold text-dark pt-3">TỔNG CỘNG:</td>
+                                        <td class="fs-4 fw-bold text-danger text-end pt-3">@(Model.TotalAmount?.ToString("#,##0")) đ</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer bg-light p-4 text-center border-top">
+                    <p class="fw-bold text-primary mb-1">Cảm ơn bạn đã mua sắm tại Fashion Shop!</p>
+                    <p class="text-muted small mb-3">Nếu có thắc mắc, vui lòng liên hệ hotline 0905 123 456</p>
+
+                    <button onclick="window.print()" class="btn btn-dark rounded-pill px-4 fw-bold">
+                        <i class="bi bi-printer me-2"></i> In hóa đơn
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
